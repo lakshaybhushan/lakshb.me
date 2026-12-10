@@ -1,4 +1,3 @@
-import React from "react";
 import { BsBoxArrowUpRight } from "react-icons/bs";
 
 export const Projects = () => {

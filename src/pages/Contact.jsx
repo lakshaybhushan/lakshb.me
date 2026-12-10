@@ -1,4 +1,3 @@
-import React from "react";
 import { useForm, ValidationError } from "@formspree/react";
 import { BsArrowUp } from "react-icons/bs";
 import { animateScroll } from "react-scroll";
