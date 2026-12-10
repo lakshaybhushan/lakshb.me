@@ -1,4 +1,4 @@
-import React, { useLayoutEffect, useRef } from "react";
+import { useLayoutEffect, useRef } from "react";
 import "./styles/blob.css";
 
 export const BlobComponent = () => {
